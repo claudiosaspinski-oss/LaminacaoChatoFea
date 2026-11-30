@@ -1,3 +1,8 @@
+## Download
+
+[Baixar a versão mais recente](https://github.com/claudiosaspinski-oss/LaminacaoChatoFea/releases/download/v1.0.0/LaminacaoChato.jar)
+
+
 # LaminacaoChatoFea
 Simulador de alargamento e força na laminação a quente de uma barra chata de aço, usando elementos finitos.
 
